@@ -53,7 +53,7 @@ This project demonstrates how **Generative AI can be used to build an interactiv
 ![Quiz Question](quiz_question.png)
 
 ## Final Quiz Score
-![Final Score](final.score.png)
+![Final Score](final_score.png)
 
 ## Final Page
 ![Final Page](final_page.png)
